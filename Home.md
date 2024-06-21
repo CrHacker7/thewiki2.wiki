@@ -29,3 +29,9 @@ Markup languages are used to add formatting and structure to text documents. The
 ## Scrum
 
 Scrum is an agile framework for managing software development projects. It emphasizes collaboration, transparency, and continuous improvement. Scrum teams work in short sprints, typically two weeks long, to deliver working software incrementally. Scrum is widely used in software development and is known for its ability to help teams respond to changing requirements and deliver high-quality software.
+
+______________________________________________________________________________________________________________________________________________
+# Wiki
+
+This project is not my own work. It was created by ALbertprofe and is being shared with their permission.
+
